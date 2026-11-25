@@ -23,7 +23,7 @@ developers := List(
 description := "The Beangle CDI Library"
 homepage := Some(uri("https://beangle.github.io/cdi/index.html"))
 
-val beangle_commons = "org.beangle.commons" % "beangle-commons" % "6.3.7"
+val beangle_commons = "org.beangle.commons" % "beangle-commons" % "6.3.8"
 
 lazy val root = (project in file("."))
   .settings(
