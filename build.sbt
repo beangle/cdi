@@ -2,7 +2,7 @@ import org.beangle.parent.Dependencies.*
 import org.beangle.parent.Settings.*
 
 organization := "org.beangle.cdi"
-version := "0.10.9"
+version := "0.10.10-SNAPSHOT"
 
 scmInfo := Some(
   ScmInfo(
